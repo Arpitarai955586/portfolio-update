@@ -1,5 +1,5 @@
 export const footerConfig = {
-  developer: 'Sagar Bisht',
+  developer: 'Arpita rai',
   text: 'Design & Developed by',
   copyright: 'All rights reserved.',
 };
